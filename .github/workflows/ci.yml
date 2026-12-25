@@ -7,7 +7,7 @@ jobs:
   ci:
     permissions:
       contents: read
-    uses: unabandoned/.github/.github/workflows/reusable-ci.yml@3acf3ec80d4af6838ddc20095ef61d1c276a6328 # v1.3.16
+    uses: unabandoned/.github/.github/workflows/reusable-ci.yml@2b24d5224f89e82083ff3e6e5db929933a28071e # v1.3.20
     with:
       node-versions: '[22, 24]'
       has-build: false
