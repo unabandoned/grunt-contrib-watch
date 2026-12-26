@@ -11,4 +11,4 @@ jobs:
       actions: read
       contents: read
       security-events: write
-    uses: unabandoned/.github/.github/workflows/reusable-codeql.yml@2b24d5224f89e82083ff3e6e5db929933a28071e # v1.3.20
+    uses: unabandoned/.github/.github/workflows/reusable-codeql.yml@fb8b477da701d68ba2be21159659394cdf0263f1 # v1.4.0
