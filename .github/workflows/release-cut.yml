@@ -8,5 +8,5 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: unabandoned/.github/.github/workflows/reusable-release-cut.yml@0e399648454aef256fbd4e599191bd1777353467 # v1.4.7
+    uses: unabandoned/.github/.github/workflows/reusable-release-cut.yml@a0d4358fb7d144800089229274a6ad27610ce55d # v1.4.8
     secrets: inherit
