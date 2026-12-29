@@ -5,4 +5,4 @@ jobs:
   commitlint:
     permissions:
       contents: read
-    uses: unabandoned/.github/.github/workflows/reusable-commitlint.yml@3e71c0f6ff88f4f94701de4a27f0b7e83ab3ee85 # v1.4.13
+    uses: unabandoned/.github/.github/workflows/reusable-commitlint.yml@b6a25ec168d7eed7d24f340289100b01c7a6ae71 # v1.4.14
