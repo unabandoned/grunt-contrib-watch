@@ -11,4 +11,4 @@ jobs:
       security-events: write
       id-token: write
       contents: read
-    uses: unabandoned/.github/.github/workflows/reusable-scorecard.yml@2c6b02fa64c286b2b7b520efdc0e6d54c4a12c69 # v1.4.19
+    uses: unabandoned/.github/.github/workflows/reusable-scorecard.yml@221b2f5f4f18515944eb91b928677fcbb25aa9c4 # v1.4.20
